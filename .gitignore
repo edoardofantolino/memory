@@ -1,5 +1,23 @@
+# Dipendenze e build
 node_modules/
+
+# Segreti e configurazioni locali
 .env
+.streamlit/secrets.toml
+
+# Editor / OS
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.venve/
+venve/
+.pytest_cache/
+
+# Dati di gioco (partite degli utenti)
+data/
